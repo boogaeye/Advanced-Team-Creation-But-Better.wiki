@@ -95,7 +95,7 @@ color: yellow
 ```
 
 ### Download ALA
-https://www.dropbox.com/s/8u7oi1n9bxtrvej/ALA.tar.gz?dl=1
+[Download](https://www.dropbox.com/s/8u7oi1n9bxtrvej/ALA.tar.gz?dl=1)
 
 # TTA Team
 
@@ -130,3 +130,6 @@ inventory:
 hint: You are {Team}, Good Luck {Role}
 color: yellow
 ```
+
+### Download TTA
+[Download](https://www.dropbox.com/s/2drg1qr9digmpji/TTA.tar.gz?dl=1)
