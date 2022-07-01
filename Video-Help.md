@@ -1,3 +1,3 @@
-[Team Creation and Configuration](https://youtu.be/aFr11WdYiMw)
+[Team Creation and Configuration](https://youtu.be/aFr11WdYiMw) (A little outdated...)
 
 Coming Soon...
